@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Keep local student data private; do not commit real student information.
+students.json
