@@ -1,0 +1,181 @@
+=== MAIN MENU ===
+
+================================================
+       SMART COLLEGE MANAGEMENT SYSTEM
+================================================
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Mark Attendance
+5. Update Fee Payment
+6. Exit
+------------------------------------------------
+Enter your choice (1-6): 6
+
+Thank you for using the Smart College Management System.
+
+=== ADD + DISPLAY ===
+
+================================================
+       SMART COLLEGE MANAGEMENT SYSTEM
+================================================
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Mark Attendance
+5. Update Fee Payment
+6. Exit
+------------------------------------------------
+Enter your choice (1-6): 1
+
+--- ADD STUDENT ---
+Enter student ID: STU001
+Enter student name: Aanya Sharma
+Enter course / department: B.Tech CSE
+Enter semester (1-12): 1
+Enter total fee: 50000
+
+Student added successfully.
+
+================================================
+       SMART COLLEGE MANAGEMENT SYSTEM
+================================================
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Mark Attendance
+5. Update Fee Payment
+6. Exit
+------------------------------------------------
+Enter your choice (1-6): 2
+
+--- ALL STUDENT RECORDS ---
+--------------------------------------------------------------------------------
+STUDENT ID         NAME                     COURSE             SEMESTER   PAID FEE
+--------------------------------------------------------------------------------
+STU001             Aanya Sharma             B.Tech CSE         1              0.00
+--------------------------------------------------------------------------------
+
+================================================
+       SMART COLLEGE MANAGEMENT SYSTEM
+================================================
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Mark Attendance
+5. Update Fee Payment
+6. Exit
+------------------------------------------------
+Enter your choice (1-6): 6
+
+Thank you for using the Smart College Management System.
+
+=== SEARCH ===
+
+================================================
+       SMART COLLEGE MANAGEMENT SYSTEM
+================================================
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Mark Attendance
+5. Update Fee Payment
+6. Exit
+------------------------------------------------
+Enter your choice (1-6): 3
+
+--- SEARCH STUDENT ---
+Enter student ID to search: STU001
+
+Student found:
+Student ID   : STU001
+Name         : Aanya Sharma
+Course       : B.Tech CSE
+Semester     : 1
+Present days : 2
+Absent days  : 0
+Total fee    : Rs. 50000.00
+Paid fee     : Rs. 15000.00
+Remaining fee: Rs. 35000.00
+
+================================================
+       SMART COLLEGE MANAGEMENT SYSTEM
+================================================
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Mark Attendance
+5. Update Fee Payment
+6. Exit
+------------------------------------------------
+Enter your choice (1-6): 6
+
+Thank you for using the Smart College Management System.
+
+=== ATTENDANCE ===
+
+================================================
+       SMART COLLEGE MANAGEMENT SYSTEM
+================================================
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Mark Attendance
+5. Update Fee Payment
+6. Exit
+------------------------------------------------
+Enter your choice (1-6): 4
+
+--- MARK ATTENDANCE ---
+Enter student ID: STU001
+Enter P for Present or A for Absent: P
+Attendance marked as PRESENT.
+
+================================================
+       SMART COLLEGE MANAGEMENT SYSTEM
+================================================
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Mark Attendance
+5. Update Fee Payment
+6. Exit
+------------------------------------------------
+Enter your choice (1-6): 6
+
+Thank you for using the Smart College Management System.
+
+=== FEE PAYMENT ===
+
+================================================
+       SMART COLLEGE MANAGEMENT SYSTEM
+================================================
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Mark Attendance
+5. Update Fee Payment
+6. Exit
+------------------------------------------------
+Enter your choice (1-6): 5
+
+--- UPDATE FEE PAYMENT ---
+Enter student ID: STU001
+Remaining fee: Rs. 35000.00
+Enter amount received: 5000
+Fee payment updated successfully.
+New remaining fee: Rs. 30000.00
+
+================================================
+       SMART COLLEGE MANAGEMENT SYSTEM
+================================================
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Mark Attendance
+5. Update Fee Payment
+6. Exit
+------------------------------------------------
+Enter your choice (1-6): 6
+
+Thank you for using the Smart College Management System.
